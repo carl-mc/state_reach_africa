@@ -86,9 +86,10 @@ where the market access of point *p* in year *t* is the sum of the
 market potential *P* of a market *m* in year *t* multiplied by the
 travel time between *p* and *m* calculated on the road network and
 discounted by a trade elasticity *θ*. Because Donaldson (2018) and Eaton
-& Kortum (2002) estimate different trade elasticity measures ($= $ 8.28
-and 3.2 respectively), I construct the market access measure for both
-parameters.
+& Kortum (2002) estimate different trade elasticity measures, I construct the market access measure for both
+parameters. The current version of the data uses a theta of $= $ 3.8 
+for Donaldson which is wrong (should be 7.8, data update pending, hat-tip to Lisa Hall for finding the error, Dec 2028)
+and 8.28 for Eaton & Kortum (2002).
 
 The data come as multi-band .tif files where each band corresponds to
 one year, in chronological order since 1940. Again, I use the 1966 road
