@@ -92,7 +92,7 @@ for Donaldson which is wrong (should be 7.8, data update pending, hat-tip to Lis
 and 8.28 for Eaton & Kortum (2002).
 
 The data come as multi-band .tif files where each band corresponds to
-one year, in chronological order since 1940. Again, I use the 1966 road
+one year, in chronological order since 1940 (to 2017) for the international market access and since 1946 (to 2016) for national market access (the difference is due to the need for the cshapes package for national market access). Again, I use the 1966 road
 data for all years before that year.
 
 <img src="README_files/figure-markdown_strict/market-1.png" width="50%" /><img src="README_files/figure-markdown_strict/market-2.png" width="50%" />
